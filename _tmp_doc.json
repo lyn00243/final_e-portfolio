@@ -1,0 +1,3847 @@
+{
+ "sect": "present",
+ "items": [
+  {
+   "i": 0,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "E-Portfolio Reflective Paper",
+     "b": true,
+     "i": false,
+     "sz": 16.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 1,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 2,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "1.1 ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Project Title ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 3,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Melody Town: From First Notes to Original Melodies",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 4,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 5,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "1.2",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Problem and Context",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 6,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Learning to read music is difficult for children who are new to music. When a child sees a note for the first ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "time,",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " they ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "have to",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " work out what sound it represents and how long it lasts. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "To",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " do this they have to connect the note's position on the staff with its pitch, ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "recognize",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " its value and keep track of the beat. Co-ordinating these demands makes standard music notation cognitively demanding for younger learners (",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Tanriguden",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", 2026).",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 7,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Our group developed Melody Town as an interactive music learning website for children with little or no musical knowledge. I chose this topic because I wanted to make their first music lessons easier to understand and more enjoyable. I wanted to give beginners the opportunity to explore some basic musical ideas through interactive practice. This was also inspired by ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Debevc",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " et al. (2020) who found that students using an app which combines visual, auditory and tactile activities scored higher in terms of musical intervals and rhythm accuracy compared to the comparison group. The results of their study encouraged us to develop activities where children see a note, ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "hear",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " the note and tap along. The experience is ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "organized",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " around a cloud map which links three ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "lessons, each with a short challenge, leading children from exploring notes towards the creation of a simple melody.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "[AI-Assisted Polishing: ChatGPT, OpenAI, 2026]",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 8,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 9,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "1.3",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Project Goals",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 10,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "We wanted Melody Town to help children who have little or no musical knowledge to take a first step into music. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Firstly,",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " we wanted them to be able to ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "recognize",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " the four note values and to connect each symbol with how long the sound lasts. We also wanted them to explore pitch by listening to a sound and finding the matching piano key. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Finally,",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " we wanted them to put these skills together and create their own simple melody. Using short interactive ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "activities,",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " we wanted to make basic music concepts easier to understand, make learning more enjoyable and encourage creative expression.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 11,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 12,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "1.4 ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Final Artifact",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 13,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Final product link",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "：",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 14,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Melody Town starts in a web browser. From the adventure map the children can enter any of the three lessons. In Meet the Notes the children tap a character or symbol and listen/watch as the dots light up in time. They then choose how many beats the note on the flashcard lasts for. In Pitch & Rhythm the children follow ascending and descending scales, listen to a mystery note and try seven keys before dragging their answer into a bag.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 15,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "In Create & Visualize the children choose notes from the library and put ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "them on a staff. There is a counter which shows how much of each bar they have filled. They can change the tempo, play the melody and download the music. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Learners can ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualise",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " their own creations.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "[AI-Assisted Translation: ChatGPT, OpenAI, 2026]",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 16,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure 1   ",
+     "b": false,
+     "i": false,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 17,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": " ",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": "A Melody in Staff Studio and Its ",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": "Visualization",
+     "b": false,
+     "i": true,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 18,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId9",
+     "target": "media/image1.png",
+     "extent": [
+      "4133087",
+      "3829675"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 20,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.1 STEAM Integration and Conceptual Understanding",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 21,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The project used three STEAM disciplines which were mathematics, arts and technology. Each of these disciplines contributed towards making music learning easier to understand, more engaging and more creative for the beginners.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 22,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Mathematics",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " was incorporated into our music activities. Children count beats, compare note values, learn 4/4 time and adjust the tempo. These activities ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "help them understand the relationships between note values, duration and rhythm. For example, in 4/4 time, a half note followed by two quarter notes fills one bar (2 + 1 + 1 beats). Replacing the final quarter note with two eighth notes still ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "fills",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " four beats (2 + 1 + 0.5 + 0.5",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "), but",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " produces a different rhythm. This allows children to explore how different note combinations can create different rhythmic patterns while keeping the same total duration.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 23,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The arts",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " were reflected in both our visual design and music ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ". We designed four characters to represent different note values and used ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "colorful",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " cloud landscapes and pastel ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "colors",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to create a playful learning environment. In addition, our ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " provides a visual representation of musical concepts. Line height represents pitch, while spacing represents rhythm. This turns abstract musical information into visual patterns that children can observe and compare. These visual elements help children connect what they see with the musical ideas they are learning, while making the learning experience more engaging.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 24,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Technology",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " makes learning interactive. Children can drag notes onto the staff, adjust the tempo and play their own melodies. A counter shows how much of each bar they have filled, helping them check their rhythmic choices. The website can also turn their musical compositions into visual artwork. By connecting note placement, playback and ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", technology allows children to apply what they have learnt, hear the results of their choices and see their melodies represented visually.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 25,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "These three disciplines are most closely connected in the composition activity. Children use their understanding of note values to decide which notes fit ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "into each bar. The counter shows how many beats they have used, while technology allows them to move notes, change the tempo and play the melody. The ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " adds an artistic way to explore the same musical choices: line height represents pitch and spacing represents rhythm. Children can compare what they see with what they hear, rather than learning note values, pitch and rhythm as separate facts. This connection matters because the project aims to make abstract musical ideas more accessible to beginners. Mathematics supports their understanding, art makes patterns visible, and technology lets them test and hear the results of their decisions. Together, the three disciplines connect understanding, observation and creative practice.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " [AI-Assisted Polishing: ChatGPT, OpenAI, 2026]",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 26,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 27,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.2",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Individual Contribution",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 28,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I was responsible for developing the initial course framework. After discussing the project ideas with my teammates, I used ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to turn our group proposal into the initial Melody Town prototype.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 29,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I suggested reducing the number of lessons because asking beginners to sing along while adjusting several audio tracks seemed too demanding for an introductory music course. After comparing",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "the",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " original",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": " version and the abridged version",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": ",",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " our group agreed to keep three lessons. I also proposed turning melodies into pictures and used ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to create an initial ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ". This gave children another way to explore the melodies they had composed.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 30,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I was also responsible for",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "content ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "integration",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " into",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " the overall ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "design",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " I",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " selected and incorporated useful design elements from the ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "TraeCN",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "version",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "(",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Another ",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": "member ",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": "is responsible for creation",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": ")",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", particularly the note-recognition and flashcard activities in Lesson 1. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I am also responsible for overall detail refinement.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I found that the musical staff generated by ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " contained errors, and it was difficult to get ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to correct them properly. Therefore, I used ChatGPT to generate a correct musical staff illustration and provided it to ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " as a visual reference, hoping that it could follow the correct notation style when revising its ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "output.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " I",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " further refined the course framework, reviewing and adjusting the planned features to make sure each could be implemented on the website.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": null
+    },
+    {
+     "t": "I chose ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " because it allowed me to develop and revise the project quickly.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 31,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.3 Evidence of Learning and Contribution",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 32,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "My i",
+     "b": true,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "nitial Melody Town prototype",
+     "b": true,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ":",
+     "b": true,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 33,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 34,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "My conversation with ",
+     "b": true,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": true,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 35,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 36,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 37,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Several pieces of evidence show how my contribution developed from an initial prototype into a more focused and workable learning experience.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 38,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The first MelodyTown",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "prototype placed several activities together, including a moving score, a song to sing and four-track controls (Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "2",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ") ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Seeing these features on one screen helped me ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "recognize",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " that the starting point might be too demanding for beginners. I proposed reducing the course to three ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "lessons",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "(",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Figure 3)",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", and our group agreed after comparing the two ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "prototypes",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ". This decision shows that I began to evaluate design from the learner’s perspective rather than judging it by the number of features.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 39,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": false,
+     "i": false,
+     "sz": null
+    },
+    {
+     "t": "2",
+     "b": false,
+     "i": false,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 40,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Initial Melody Town",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": "prototype",
+     "b": false,
+     "i": false,
+     "sz": 13.5
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": null
+    }
+   ],
+   "imgs": [
+    {
+     "rid": "rId12",
+     "target": "media/image2.png",
+     "extent": [
+      "5616222",
+      "3397334"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 42,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 43,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 44,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 45,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 46,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 47,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 48,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 49,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 50,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 51,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 52,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 53,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    },
+    {
+     "t": "3",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 54,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "three-lesson MelodyTown prototype.",
+     "b": false,
+     "i": true,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 55,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId13",
+     "target": "media/image3.png",
+     "extent": [
+      "5774267",
+      "2571276"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 57,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The integration screenshots show how I contributed to combining my ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " prototype with my teammate’s ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "TraeCN",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " version (Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "4",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "). We retained the clearer note-recognition and flashcard activities for Lesson 1, while removing activities that were unnecessary in Lesson 3. I also refined the combined course framework and checked whether its planned features could be implemented. This taught me to compare individual activities according to their learning purpose and feasibility, rather than choosing one complete prototype.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 58,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    },
+    {
+     "t": "4",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 59,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": " conversation documenting the integration of the ",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": " and ",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": "TraeCN",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": " versions.",
+     "b": false,
+     "i": true,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 60,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 61,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId14",
+     "target": "media/image4.png",
+     "extent": [
+      "4714433",
+      "3201246"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Another screenshot records my proposal to add melody ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualisation",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to Lesson 3(Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "5",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "). I used ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to develop this feature, which connects children’s note choices with a visual representation of their melody. Further screenshots (Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "6",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ") document practical refinements, including adding a music-download function, adjusting the first lesson’s beat-progress display and removing unnecessary controls. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " reported that the download produced a valid WAV file and that the note-duration markers reached the expected positions for whole, half, quarter and eighth notes. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 63,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    },
+    {
+     "t": "5",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 64,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Melody",
+     "b": false,
+     "i": true,
+     "sz": 10.0
+    },
+    {
+     "t": "Town ",
+     "b": false,
+     "i": true,
+     "sz": 10.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": true,
+     "sz": 10.0
+    },
+    {
+     "t": " added to Lesson 3.",
+     "b": false,
+     "i": true,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 65,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId15",
+     "target": "media/image5.png",
+     "extent": [
+      "3820937",
+      "2444936"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 67,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "F",
+     "b": false,
+     "i": false,
+     "sz": null
+    },
+    {
+     "t": "igure ",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    },
+    {
+     "t": "6",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 68,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": true,
+     "sz": 10.0
+    },
+    {
+     "t": " conversations documenting interface refinements and reported functional checks.",
+     "b": false,
+     "i": true,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 69,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId16",
+     "target": "media/image6.png",
+     "extent": [
+      "5943600",
+      "4523105"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Finally, I used a musical staff illustration generated with ChatGPT (Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "7) as a reference when correcting errors in ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy’s",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " staff ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "output.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " This",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " helped me ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "recognize",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " that visual accuracy matters as much as appearance in a music-learning resource. Overall, the screenshots, prompts and prototype iterations show my contribution to simplifying the lesson sequence, integrating activities and refining features. They also show my learning: a successful design must be understandable to beginners, musically accurate and technically workable.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 71,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    },
+    {
+     "t": "7",
+     "b": true,
+     "i": false,
+     "sz": 10.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 72,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "ChatGPT-generated musical staff reference used to correct ",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": "WorkBuddy’s",
+     "b": false,
+     "i": true,
+     "sz": null
+    },
+    {
+     "t": " notation errors",
+     "b": false,
+     "i": true,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 73,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId17",
+     "target": "media/image7.png",
+     "extent": [
+      "3013113",
+      "3548456"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 75,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.4 Engagement with Literature",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 76,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The literature gave me ideas for Melody Town, but I considered how well each finding fitted our young learners and the functions we were developing.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 77,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Papert",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " and Harel (1991) introduced constructionism, which ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "emphasizes",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "learning through making and developing meaningful creations. This helped me ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "improve",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " our third lesson, Create & Visualize. Rather than only ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "recognizing",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " musical symbols, children can choose notes, place them on a staff and play their own melodies. They can also see their compositions through the ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " feature. I considered this a way for children to explore musical ideas through their own creations. However, creating a melody alone does not necessarily mean that children understand note values or pitch. The activity should also encourage them to think about the musical choices they make.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 78,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Liu et al. (2025) reviewed 15 studies of digital tools in elementary music education. They found that digital tools can support musical skills and ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "engagement. This",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " supported our use of drag-and-drop notes, playback, tempo controls and beat indicators. However, I treated these findings as a reason to explore digital tools, not proof that every interactive feature would improve learning.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 79,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Kang and Yoo (2021) studied 37 elementary students composing melodies with notation software and handwritten notation. 76% preferred the software, partly because they could play back their compositions. This supported our decision to let children place notes on a staff and listen to their melodies. However, handwritten compositions scored higher for craftsmanship. This reminded me that digital tools make it easier to try and hear musical ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "ideas but",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " are not better in every respect. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 80,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Sanz-Camarero et al. (2023) discuss the role of arts education in integrated STEAM projects. Their work encouraged me to connect visual design ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "with musical concepts. We designed four characters to represent note values and used line height and spacing to represent pitch and rhythm. I wanted the visuals to help children notice musical patterns, not just make the website attractive. Visuals also need to match the sounds clearly, so they support rather than distract from music learning.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 81,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Chou et al. (2026) studied how people use natural-language prompts to develop software, a practice known as vibe coding. Their research helped me see this as more than giving an instruction and accepting the result. When I asked ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to remove repeated text from Lesson 3, my unclear instruction led it to delete the entire optional melody-",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualisation",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " module. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I then restored the ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "feature ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ".",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " learned to state what should change and what must remain, then check whether other functions were affected. AI can speed up development, but I remain responsible for reviewing the result.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "[AI-Assisted Idea ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Organisation",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ": ChatGPT, OpenAI, 2026]",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 82,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 83,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.5",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Feedback and Iterative Improvement",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 84,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I collected qualitative feedback in two rounds of testing (Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "8",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "). A teaching assistant tried Melody Town in the first round, followed by one classmate in the second. I introduced the website, observed how they used it and asked about their experience and possible ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "improvements. I",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " considered their spoken comments alongside my observations of their actions.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 85,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The clearest suggestion from the first round was to add a way to save a completed melody. This showed that our design had focused on how children ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "would start ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "composing but",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " had paid less attention to what they might want to do with their work afterwards. After discussing the suggestion, we added a Download Music option (Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "9",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "). I helped revise and retest the website. This change extended the activity beyond creating a melody by allowing learners to keep or share their finished work.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 86,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "In the second round, my classmate felt that the lesson sequence made sense. She also described the visual design as appealing and suitable for children. I interpreted her comments as positive feedback on the ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "organization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " and presentation of the website. They suggested that the three lessons were understandable to an adult user and that the visual style was considered appropriate for the intended audience. However, these comments were opinions about the design, not evidence that children could use the activities independently or understand the musical concepts.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 87,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "The feedback had limitations. Both testers were adults, and both had heard my introduction, which may have influenced how they understood the lessons. We did not collect evidence showing whether children could read notation, keep a beat or compose independently. The two rounds therefore helped us improve the website’s usability and ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "presentation but",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " could not establish its learning outcomes. A future trial with children would be needed to understand whether the activities support music learning in practice. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 88,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": true,
+     "i": false,
+     "sz": null
+    },
+    {
+     "t": "8",
+     "b": true,
+     "i": false,
+     "sz": null
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 89,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Adult testing sessions",
+     "b": false,
+     "i": true,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 90,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 91,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId18",
+     "target": "media/image8.png",
+     "extent": [
+      "4497572",
+      "3043549"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 92,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 93,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 94,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Figure ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "9",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 95,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Download Music button added following tester feedback.",
+     "b": false,
+     "i": true,
+     "sz": null
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 96,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 97,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": [
+    {
+     "rid": "rId19",
+     "target": "media/image9.png",
+     "extent": [
+      "2667000",
+      "1219200"
+     ]
+    }
+   ]
+  },
+  {
+   "i": 98,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 99,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.6",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Project Outcome and Learning",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 100,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "This project connected the module’s learning outcomes with Melody Town.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 101,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "First, I learned STEAM is more than combining subjects. In Melody Town, mathematics helps children understand note values and rhythm, art makes musical patterns visible, and technology lets them change and hear melodies. I see interdisciplinary design as connecting these areas around a shared learning purpose.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 102,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Second, I learned to design for learners and revise ideas collaboratively. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "My first prototype combined a moving score, singing and four-track controls on one screen. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " thought this might overwhelm beginners, so I suggested fewer lessons. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "During the design ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "process",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ",",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "c",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "omparing",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " my version with a classmate’s helped our group select activities from both and ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "organize",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " the lessons around note values, pitch and composition. I learned to treat prototypes as plans to improve, not finished products.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 103,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Third, I learned to use AI as a development aid, not a substitute for design decisions. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " helped me build and revise the prototype, but clear instructions and checking remained necessary. I asked it to remove repeated text from Lesson 3, but my unclear instruction led it to delete the entire optional melody-",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " module. I learned to specify changes and inspect the result.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 104,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Finally, I learned to interpret feedback carefully. During testing, I collected comments from a teaching assistant and one classmate. The assistant’s suggestion led us to add a Download Music feature, while my classmate found the lesson sequence clear and the visuals appealing. I interpreted these as feedback on usability and presentation, not evidence of children’s learning. To evaluate learning, ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I would observe whether children can identify note values, match heard pitches to the correct piano keys, follow a beat and create a melody.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " [AI-Assisted Polishing: ChatGPT, OpenAI, 2026]",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 105,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 106,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "2.7",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "AI Use Statement",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 107,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " helped me build my initial ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Melo",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "dyTown",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "prototype a",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "nd develop the melody ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "visualisation",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " feature. I checked its outputs against my intended ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "design and reviewed changes before accepting them.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I also used ChatGPT to create a musical staff illustration and shared it with ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "WorkBuddy",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " to guide the correction of its notation.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 108,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I used ChatGPT for translation, ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "organising",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ideas and language refinement. I reviewed its suggestions against my project materials and the assessment ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "brief and",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " made my own decisions about the final content.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 109,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 110,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "3",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": " ",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    },
+    {
+     "t": "Future Development",
+     "b": true,
+     "i": false,
+     "sz": 14.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 111,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "If I continue developing Melody Town, I ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "would",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " review its musical content, instructions and interactive features with support from a music teacher. Following ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Papert",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " and Harel (1991), who ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "emphasise",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " learning through making, I would ask children not only to create melodies but also to explain their choices of notes and rhythms. This would help me understand whether composition supports their understanding of musical concepts.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 112,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I would then arrange a small trial with beginner learners. Feedback from adults helped us improve the website, but it cannot show what children ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "understand.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "I",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "would observe whether children can identify note values, match heard pitches to the correct piano keys, follow a beat and create a melody.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " I would also investigate whether drag-and-drop notes, playback and tempo controls help them with these activities. Liu et al. (2025) found that digital tools can support music learning, but their value in Melody Town would need to be checked with its intended users.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 113,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "I would use the findings to revise the lessons and ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "instructions and",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " test the ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "website after each update to ensure its functions still work. This would require more time, access to children and support from music teachers. These steps could make Melody Town more useful for beginner music learning.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " [AI-Assisted Idea ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Organization",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ": ChatGPT, OpenAI, 2026]",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 114,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 115,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 116,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 117,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 118,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 119,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 120,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 121,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 122,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 123,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 124,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 125,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 126,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": true,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 127,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  },
+  {
+   "i": 128,
+   "style": null,
+   "jc": "center",
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "References",
+     "b": true,
+     "i": false,
+     "sz": 16.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 129,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Chou, Y.-H., Jiang, B., Chen, Y. W., Weng, M., Jackson, V., Zimmermann, T., & Jones, J. A. (2026). Building software by rolling the dice: A qualitative study of vibe coding. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Proceedings of the ACM on Software Engineering, 3",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": "(FSE), 1712–1734. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 130,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Debevc",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", M., Weiss, J., ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Šorgo",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", A., & Kožuh, I. (2020). Solfeggio learning and the influence of a mobile application based on visual, auditory and tactile modalities. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "British Journal of Educational Technology, 51",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": "(1), 177–193. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 131,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Kang, S., & Yoo, H. (2021). Elementary students’ music compositions with notation-based software and handwritten notation assisted by classroom instruments. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Bulletin of the Council for Research in Music Education",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": ", (227), 29–44. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 132,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Liu, Y., Tran, V. C., Kiss, B., Oo, T. Z., Szabó, N., & Józsa, K. (2025). The use and effectiveness of digital tools in elementary music education: A systematic review. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Music & Science, 8",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": ", 1–23. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 133,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Papert, S., & Harel, I. (1991). Situating constructionism. In I. Harel & S. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Papert",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " (Eds.), ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Constructionism: Research reports and essays, 1985–1990",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": " (pp. 1–11). ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Ablex",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": " Publishing Corporation.",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 134,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Sanz-Camarero, R., Ortiz-Revilla, J., & Greca, I. M. (2023). The impact of integrated STEAM education on arts education: A systematic review. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Education ",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": "Sciences, 13",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": "(11), 1139. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 135,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [
+    {
+     "t": "Tanriguden",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": ", B. (2026). A cognitive load theory-based teaching method to Western standard music notation. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    },
+    {
+     "t": "Journal of General Music Education, 39",
+     "b": false,
+     "i": true,
+     "sz": 13.0
+    },
+    {
+     "t": "(3), 15–24. ",
+     "b": false,
+     "i": false,
+     "sz": 13.0
+    }
+   ],
+   "imgs": []
+  },
+  {
+   "i": 136,
+   "style": null,
+   "jc": null,
+   "keepNext": false,
+   "pageBreakBefore": false,
+   "pageBreakInRuns": false,
+   "runs": [],
+   "imgs": []
+  }
+ ]
+}
